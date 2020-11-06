@@ -1,7 +1,7 @@
--[ ] Add trigger weights
+- [ ] Add trigger weights
 
--[ ] Add BTag SF (DeepCSV)
+- [ ] Add BTag SF (DeepCSV)
 
--[ ] Add histogram for yield
+- [ ] Add histogram for yield
 
--[ ] Add Histograms 
+- [ ] Add Histograms 
