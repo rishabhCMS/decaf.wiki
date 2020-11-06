@@ -1,7 +1,19 @@
-- [ ] Add trigger weights
+- [ ] **Add trigger weights**
 
-- [ ] Add BTag SF (DeepCSV)
+- [ ] **Add BTag SF (DeepCSV)**
 
-- [ ] Add histogram for yield
+- [ ] **Add histogram for yield**
 
-- [ ] Add Histograms 
+- [ ] ****Add Histograms**** 
+
+- [ ] **Add new samples**
+
+    - [ ] **Wjets W pT 50 100 GeV**
+
+    > /WJetsToLNu_Pt-50To100_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
+
+    - [ ] **Jet HT 70-100 GeV**
+
+    > /WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
+
+
