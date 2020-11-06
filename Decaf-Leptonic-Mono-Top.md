@@ -163,6 +163,7 @@ enter you github credentials
      
      - **submitting all jobs with condor**
      ````console
+     [runiyal@ui20 analysis]$  python processors/leptonic_Nov6_V1.py -y 2018
      [runiyal@ui20 analysis]$  python run_condor.py --processor=lep_monotop_v1_2018 --metadata=2018 --cluster=kisti -t -x #this generates .futures files
      [runiyal@ui20 analysis]$  python reduce_condor.py -f hists/lep_monotop_v1_2018 -c kisti -t -x
      [runiyal@ui20 analysis]$  python merge_condor.py -f hists/lep_monotop_v1_2018 -c kisti -t -x
