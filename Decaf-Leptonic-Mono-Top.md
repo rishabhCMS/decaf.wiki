@@ -170,7 +170,11 @@ enter you github credentials
      [runiyal@ui20 analysis]$  python merge.py -f hists/lep_monotop_v1_2018 -p # postpocess
      [runiyal@ui20 analysis]$  python scale.py -f hists/lep_monotop_v1_2018.merged
      ````
-     
+
+copy scaled file to LPC for jupyter NB analysis
+    
+scp -r -P 4280 runiyal@ui20.sdfarm.kr:/cms/scratch/runiyal/decaf_oct20/decaf/analysis/hists/lep_monotop2018.scaled . 
+
      - **Plotting**
       
 4. **Accessing Jupyter NB on KISTI**
