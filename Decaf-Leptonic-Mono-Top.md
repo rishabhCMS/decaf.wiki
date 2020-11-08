@@ -173,8 +173,10 @@ enter you github credentials
 
 copy scaled file to LPC for jupyter NB analysis
     
-scp -r -P 4280 runiyal@ui20.sdfarm.kr:/cms/scratch/runiyal/decaf_oct20/decaf/analysis/hists/lep_monotop2018.scaled . 
-
+````console
+Go to LPC and execute
+scp -r -P 4280 runiyal@ui20.sdfarm.kr:/cms/scratch/runiyal/decaf_nov6/decaf/analysis/hists/lep_monotop_v1_2018.scaled . 
+````
      - **Plotting**
       
 4. **Accessing Jupyter NB on KISTI**
