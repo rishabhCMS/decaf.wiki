@@ -6,13 +6,15 @@ Nov 8, 2020 Sunday: Condor Jobs submitted with only trigger weights and no btags
 > also noticed that the trigger SF were wrong, was using met SF for ele region 
 > have to find out the trigger SF for muon region
 
-Nov 8, 2020 Sunday: Condor Jobs submitted with btag and Trigger weight (for single ele triggers & met trigger weights for muons which is wrong) but removing CSEV weights
+Nov 8, 2020 Sunday: Condor Jobs submitted with btag deepCSV Medium ID and Trigger weight (for single ele triggers & met trigger weights for muons which is wrong) but removing CSEV weights
 > the electron CR plots look decent
 > the muon region sucks mostly due to met weights I was applying
 
 Nov 9,2020 Monday: Condor Jobs submitted again with
-1. btag SF
+1. btag SF deepCSV Medium ID
 2. 2018 Single Electron SF
 3. 2018 Single Muon SF
 4. No CSEV Weights
 > Jobs are still going on 
+
+Nov 10, 2020 Tuesday: 
