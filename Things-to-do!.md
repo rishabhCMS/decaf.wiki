@@ -17,3 +17,14 @@
     > /WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
 
 
+**Suggestions from Nov 10 [presentation](https://docs.google.com/presentation/d/1sRKt4JR3xH7BdR0OJMz7qIA0pbyt0-x06vpmyXfnkyg/edit?usp=sharing)**
+
+> - [ ] add csev weights
+
+> - [ ] Single muon trigger weights for ISoMu24
+
+> - [ ] change B-tagging to deepFlavor Medium id
+
+- [ ] apply cut for mT bw 100-310
+
+- [ ] Yield table for contribution of each process in each control region 
