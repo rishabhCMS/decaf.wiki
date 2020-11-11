@@ -15,6 +15,6 @@ Nov 9,2020 Monday: Condor Jobs submitted again with
 2. 2018 Single Electron SF
 3. 2018 Single Muon SF
 4. No CSEV Weights
-> Jobs are still going on 
+> no change from the previous plots
 
 Nov 10, 2020 Tuesday: 
