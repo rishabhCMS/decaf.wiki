@@ -15,6 +15,11 @@ Nov 9,2020 Monday: Condor Jobs submitted again with
 2. 2018 Single Electron SF
 3. 2018 Single Muon SF
 4. No CSEV Weights
-> no change from the previous plots (muon regions look bad)
+> no change from the previous plots (muon regions look bad) bc the weights for Single muon were wrongly extracted
 
-Nov 10, 2020 Tuesday: 
+Nov 11, 2020 Wednesday: Condor Jobs submitted again with
+1. btag SF deepFlav Medium ID
+2. 2018 Single Electron SF
+3. 2018 Single Muon SF
+4. No CSEV Weights 
+> Check on these 
