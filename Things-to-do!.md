@@ -2,7 +2,7 @@
 
 - [x] **Add BTag SF (DeepCSV)**
 
-- [ ] **Add histogram for yield**
+- [x] **Add histogram for yield**
 
 - [x] ****Add Histograms**** 
 
@@ -22,8 +22,8 @@
 
 > - [x] Single muon trigger weights for ISoMu24
 
-> - [ ] change B-tagging deepCSV to deepFlavor Medium id
+> - [x] change B-tagging deepCSV to deepFlavor Medium id
 
 - [ ] apply cut for mT bw 100-310
 
-- [ ] Yield table for contribution of each process in each control region 
+- [x] Yield table for contribution of each process in each control region 
