@@ -4,7 +4,7 @@
 
 - [ ] **Add histogram for yield**
 
-- [ ] ****Add Histograms**** 
+- [x] ****Add Histograms**** 
 
 - [ ] **Add new samples**
 
@@ -19,11 +19,10 @@
 
 **Suggestions from Nov 10 [presentation](https://docs.google.com/presentation/d/1sRKt4JR3xH7BdR0OJMz7qIA0pbyt0-x06vpmyXfnkyg/edit?usp=sharing)**
 
-> - [ ] add csev weights
 
-> - [ ] Single muon trigger weights for ISoMu24
+> - [x] Single muon trigger weights for ISoMu24
 
-> - [ ] change B-tagging to deepFlavor Medium id
+> - [ ] change B-tagging deepCSV to deepFlavor Medium id
 
 - [ ] apply cut for mT bw 100-310
 
