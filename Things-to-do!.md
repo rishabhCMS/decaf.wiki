@@ -1,8 +1,8 @@
 - [x] **Add trigger weights**
 
-- [x] **Add BTag SF (DeepCSV)**
+- [x] **~Add BTag SF (DeepCSV)~** **Changed to DeepFlav in order to be consistent**
 
-- [x] **Add histogram for yield**
+- [x] **Add histogram for yield** (I will extract these numbers from the histograms)
 
 - [x] ****Add Histograms**** 
 
