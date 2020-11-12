@@ -27,3 +27,10 @@
 - [ ] apply cut for mT bw 100-310
 
 - [x] Yield table for contribution of each process in each control region 
+
+
+** Suggestion from CUAHEP meeting on November 12**
+
+- [ ] Make Histograms of the Scale Factors for events weights applied 
+
+> - [ ] Muons (because muons plots are not looking great
