@@ -9,3 +9,12 @@ $ git remote -v
 > origin  git@github.com:USERNAME/REPOSITORY.git (fetch)
 > origin  git@github.com:USERNAME/REPOSITORY.git (push)
 ````
+
+## 2. Plotting a 2d hist in root
+````
+f1 = ROOT.TFile.Open('../data/trigger_eff/EfficienciesAndSF_2018Data_AfterMuonHLTUpdate.root')
+h = f1.Get('IsoMu24_PtEtaBins/pt_abseta_ratio')
+c1 = ROOT.TCanvas()
+h.Draw('colz')
+c1.Print('sf_mu.png')
+````
