@@ -21,5 +21,6 @@ Nov 11, 2020 Wednesday: Condor Jobs submitted again with
 1. btag SF deepFlav Medium ID
 2. 2018 Single Electron SF
 3. 2018 Single Muon SF
-4. No CSEV Weights 
-> Check on these 
+4. CSEV Weights added
+> No much change from previous plots
+
