@@ -8,7 +8,7 @@
 
 - [ ] **Add new samples**
 
-    - [ ] **Wjets W pT 50 100 GeV**
+    - [x] **Wjets W pT 50 100 GeV**
 
     > /WJetsToLNu_Pt-50To100_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
 
