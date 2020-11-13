@@ -40,4 +40,10 @@ Log file is /uscms_data/d3/runiyal/CMSSW_10_2_18/src/PhysicsTools/NanoTuples/cra
 
 
 
-python crab.py -p mc_NANO_2018.py -o store/user/runiyal/nano2018 -t NanoTuples-2018 -i miniaod2018.txt  --send-external -s EventAwareLumiBased -n 14452 --work-area crab_projects_mc_new_2018 --dryrun
+python crab.py -p mc_NANO_2018.py -o /store/user/runiyal/nano2018 -t NanoTuples-2018 -i miniaod2018.txt  --send-external -s EventAwareLumiBased -n 20160 --work-area crab_projects_mc_new_2018 --dryrun
+
+crab status -d crab_projects_mc_new_2018/crab_WJetsToLNu_Pt-50To100_TuneCP5_13TeV-amcatnloFXFX-pythia8
+
+
+
+
