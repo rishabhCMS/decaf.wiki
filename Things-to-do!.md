@@ -12,7 +12,7 @@
     - [ ] *calculate cross section
     > /WJetsToLNu_Pt-50To100_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
 
-    - [ ] **Jet HT 70-100 GeV**
+    - [x] **Jet HT 70-100 GeV**
     - [ ] *calculate cross section
     > /WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
 
@@ -31,6 +31,6 @@
 
 ** Suggestion from CUAHEP meeting on November 12**
 
-- [ ] Make Histograms of the Scale Factors for events weights applied 
+- [x] Make Histograms of the Scale Factors for events weights applied 
 
 > - [ ] Muons (because muons plots are not looking great
