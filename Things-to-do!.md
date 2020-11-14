@@ -6,14 +6,14 @@
 
 - [x] ****Add Histograms**** 
 
-- [ ] **Add new samples**
+- [x] **Add new samples**
 
     - [x] **Wjets W pT 50 100 GeV**
-    - [ ] *calculate cross section
+    - [x] *calculate cross section (I slacked and used xsdb xross-sections)
     > /WJetsToLNu_Pt-50To100_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
 
     - [x] **Jet HT 70-100 GeV**
-    - [ ] *calculate cross section
+    - [x] *calculate cross section (I slacked and used xsdb xross-sections)
     > /WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
 
 
@@ -33,4 +33,4 @@
 
 - [x] Make Histograms of the Scale Factors for events weights applied 
 
-> - [ ] Muons (because muons plots are not looking great
+> - [x] Muons (because muons plots are not looking great
