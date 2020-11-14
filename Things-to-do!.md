@@ -29,7 +29,7 @@
 - [x] Yield table for contribution of each process in each control region 
 
 
-** Suggestion from CUAHEP meeting on November 12**
+**Suggestion from CUAHEP meeting on November 12**
 
 - [x] Make Histograms of the Scale Factors for events weights applied 
 
