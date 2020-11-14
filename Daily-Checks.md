@@ -30,4 +30,9 @@ Nov 12, 2020 Thursday: condor Jobs submitted again
 3. 2018 Single Muon SF
 4. using loose lepton for delta R calculation
 5. met.pT >=100
-> check tomorrow
+> no noticeable change
+
+Nov 14, 2020 Saturday : condor Jobs submitted again
+1. all the prev changes
+2. added new sample for Wjet 50-100 and JetHT 0-70
+> Check these
