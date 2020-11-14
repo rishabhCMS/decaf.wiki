@@ -23,7 +23,8 @@ crab status -d crab_projects_mc_new_2018/crab_WJetsToLNu_Pt-50To100_TuneCP5_13Te
 ******************************************************************************************************
 **`/WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM`**
 ******************************************************************************************************
-rm -rf crab_projects_test
+`rm -rf crab_projects_test`
+
 in the testConfig.py edit the name of the dataset
 
 in the miniaod2018.txt add the name of the dataset
