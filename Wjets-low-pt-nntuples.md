@@ -46,6 +46,14 @@ https://monit-grafana.cern.ch/d/cmsTMDetail/cms-task-monitoring-task-view?orgId=
 
 crab status -d crab_projects_mc_new_2018/crab_WJetsToLNu_Pt-50To100_TuneCP5_13TeV-amcatnloFXFX-pythia8
 
+******************************************************************************************************
 
+/WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM
 
+rm -rf crab_projects_test
+crab submit --config=testConfig.py --dryrun
 
+python crab.py -p mc_NANO_2018.py -o /store/user/runiyal/nano2018 -t NanoTuples-2018 -i miniaod2018.txt  --send-external -s EventAwareLumiBased -n 13540 --work-area crab_projects_mc_new_2018 --dryrun
+crab status -d crab_projects_mc_new_2018/crab_WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8
+
+https://monit-grafana.cern.ch/d/cmsTMDetail/cms-task-monitoring-task-view?orgId=11&var-user=runiyal&var-task=201114_141417%3Aruniyal_crab_WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8&from=1605359657000&to=now
