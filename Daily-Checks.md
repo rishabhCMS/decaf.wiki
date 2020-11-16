@@ -39,3 +39,8 @@ Nov 14, 2020 Saturday : condor Jobs submitted again
 > the data/MC raio improved overall 
 > the region with muons is still terrible
 > I have to look into this
+
+Nov 16, 2020 Monday: Condor Jobs submitted again
+1. same prev conditions
+2. Met>200
+> check these
