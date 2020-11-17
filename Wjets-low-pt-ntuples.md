@@ -44,3 +44,7 @@ https://monit-grafana.cern.ch/d/cmsTMDetail/cms-task-monitoring-task-view?orgId=
 ## 2. b. Calculating cross-section
 
 ## 3. Datasets and Trigger [info](https://docs.google.com/spreadsheets/d/1bII_92pCrgk20A9FMIIHsOsYYj3f-lLjsoRkP_ZNQW4/edit#gid=1040120160)
+
+## 4. SingleMuon datasets
+
+python crab.py -p data_NANO_2018ABC.py -o /store/user/runiyal/nano2018 -t NanoTuples-2018 -i miniaod2018ABC_muon.txt  --send-external -s EventAwareLumiBased -n 16389 --work-area crab_projects_data_2018 -j Cert_314472-325175_13TeV_17SeptEarlyReReco2018ABC_PromptEraD_Collisions18_JSON.txt --dryrun
