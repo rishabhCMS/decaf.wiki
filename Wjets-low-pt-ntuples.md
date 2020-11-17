@@ -45,6 +45,26 @@ https://monit-grafana.cern.ch/d/cmsTMDetail/cms-task-monitoring-task-view?orgId=
 
 ## 3. Datasets and Trigger [info](https://docs.google.com/spreadsheets/d/1bII_92pCrgk20A9FMIIHsOsYYj3f-lLjsoRkP_ZNQW4/edit#gid=1040120160)
 
-## 4. SingleMuon datasets
+## 4. SingleMuon datasets era ABC 2018
+******************************************************************************************************
+**`SingleMuon/Run2018A-17Sep2018-v2/MINIAOD`**
+**`SingleMuon/Run2018B-17Sep2018-v1/MINIAOD`**
+**`SingleMuon/Run2018C-17Sep2018-v1/MINIAOD`**
+******************************************************************************************************
+````python
 
 python crab.py -p data_NANO_2018ABC.py -o /store/user/runiyal/nano2018 -t NanoTuples-2018 -i miniaod2018ABC_muon.txt  --send-external -s EventAwareLumiBased -n 16389 --work-area crab_projects_data_2018 -j Cert_314472-325175_13TeV_17SeptEarlyReReco2018ABC_PromptEraD_Collisions18_JSON.txt --dryrun
+crab status -d crab_projects_data_2018/crab_SingleMuon_Run2018A-17Sep2018-v2
+crab status -d crab_projects_data_2018/crab_SingleMuon_Run2018B-17Sep2018-v1
+crab status -d crab_projects_data_2018/crab_SingleMuon_Run2018C-17Sep2018-v1
+````
+
+## 4. SingleMuon datasets era D 2018
+******************************************************************************************************
+**`/SingleMuon/Run2018D-22Jan2019-v2/MINIAOD`**
+******************************************************************************************************
+````python
+
+python crab.py -p data_NANO_2018D.py -o /store/user/runiyal/nano2018 -t NanoTuples-2018 -i miniaod2018D_muon.txt  --send-external -s EventAwareLumiBased -n 9110 --work-area crab_projects_data_2018 -j Cert_314472-325175_13TeV_17SeptEarlyReReco2018ABC_PromptEraD_Collisions18_JSON.txt --dryrun
+crab_projects_data_2018/crab_SingleMuon_Run2018D-22Jan2019-v2
+````
