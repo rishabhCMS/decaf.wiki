@@ -40,7 +40,7 @@ Nov 14, 2020 Saturday : condor Jobs submitted again
 > the region with muons is still terrible
 > I have to look into this
 
-Nov 16, 2020 Monday: Condor Jobs submitted again
+Nov 17, 2020 Tuesday: Condor Jobs submitted again
 1. same prev conditions
-2. Met>200
+2. added Single muon datasets
 > check these
