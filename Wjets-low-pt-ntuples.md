@@ -42,3 +42,5 @@ https://monit-grafana.cern.ch/d/cmsTMDetail/cms-task-monitoring-task-view?orgId=
 ````
 
 ## 2. b. Calculating cross-section
+
+## 3. Datasets and Trigger [info](https://docs.google.com/spreadsheets/d/1bII_92pCrgk20A9FMIIHsOsYYj3f-lLjsoRkP_ZNQW4/edit#gid=1040120160)
