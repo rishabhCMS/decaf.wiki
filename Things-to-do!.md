@@ -38,7 +38,7 @@
 
 **Suggestions from Doug on Nov 17**
 
-- [ ]Check the corrections applied
+- [ ] Check the corrections applied
 
 - [ ] Check the plot for MET excess at low met
 
