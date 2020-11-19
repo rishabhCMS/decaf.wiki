@@ -23,4 +23,7 @@ c1.Print('sf_mu.png')
 ````console
 convert test1.png test1.gif # conver image to gif
 gifsicle --delay=50 *.gif --loopcount=infinite --output OUT.gif
+
+FILES=*.png
+for i in $FILES; do convert $i $i.gif; rm $i; done
 ````
