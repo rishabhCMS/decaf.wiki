@@ -46,6 +46,4 @@
 
 - [ ] also include overflow bins in yield tables 
 
-- [ ] i think I am also double counting the Wpt dataset for 50-100
-
-> because there already exists a dataset for 50-100 and I also produced the same sample again
+- [ ] calculate the cross-sections using xsec analyzer
