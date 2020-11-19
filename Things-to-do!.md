@@ -34,3 +34,14 @@
 - [x] Make Histograms of the Scale Factors for events weights applied 
 
 > - [x] Muons (because muons plots are not looking great
+
+
+**Suggestions from Doug on Nov 17**
+
+- [ ]Check the corrections applied
+
+- [ ] Check the plot for MET excess at low met
+
+- [ ] reco, trigger and iso SF
+
+- [ ] also include overflow bins in yeild tables 
