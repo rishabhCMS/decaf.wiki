@@ -38,12 +38,23 @@
 
 **Suggestions from Doug on Nov 17**
 
-- [ ] Check the corrections applied
+- [x] Check the corrections applied
 
-- [ ] Check the plot for MET excess at low met
+- [x] Check the plot for MET excess at low met
 
-- [ ] reco, trigger and iso SF
+- [x] reco, trigger and iso SF
 
-- [ ] also include overflow bins in yield tables 
+- [x] also include overflow bins in yield tables 
 
 - [ ] calculate the cross-sections using xsec analyzer
+
+
+**Suggestions from Doug, michael, matteo on Nov 24**
+
+- [x] remove btag sf
+
+- [x] do not add k-factors to Wjets p binned samples
+
+- [ ] https://github.com/rishabhCMS/decaf/blob/master/analysis/data/process.py#L275 look for this process to add or to not add the V+jets K factors
+
+- [ ] Kfactors are only need for LO HT binned W/Z+jets samples
