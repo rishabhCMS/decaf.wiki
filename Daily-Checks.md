@@ -44,3 +44,9 @@ Nov 17, 2020 Tuesday: Condor Jobs submitted again
 1. same prev conditions
 2. added Single muon datasets
 > Data/MC loks ok for region with muons but there is a 20% offset
+
+Nov 17, 2020 Tuesday: Condor Jobs submitted again
+1. same prev condition
+2. added Gjets dataset
+3. applied filter for applying V+jets K-factors only to w+jets HT binned samples
+4. removed btagg SF
