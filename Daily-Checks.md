@@ -50,3 +50,28 @@ Nov 17, 2020 Tuesday: Condor Jobs submitted again
 2. added Gjets dataset
 3. applied filter for applying V+jets K-factors only to w+jets HT binned samples
 4. removed btagg SF
+
+error
+````
+concurrent.futures.process._RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "/cvmfs/sft.cern.ch/lcg/releases/Python/3.6.5-f74f0/x86_64-centos7-gcc8-opt/lib/python3.6/concurrent/futures/process.py", line 175, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/var/lib/condor/execute/dir_299391/site-packages/coffea/processor/executor.py", line 618, in _get_metadata
+    raise e
+  File "/var/lib/condor/execute/dir_299391/site-packages/coffea/processor/executor.py", line 595, in _get_metadata
+    file = uproot.open(item.filename, xrootdsource=xrootdsource)
+  File "/var/lib/condor/execute/dir_299391/site-packages/uproot/rootio.py", line 57, in open
+    return xrootd(path, xrootdsource=xrootdsource, **options)
+  File "/var/lib/condor/execute/dir_299391/site-packages/uproot/rootio.py", line 77, in xrootd
+    return ROOTDirectory.read(openfcn(path), **options)
+  File "/var/lib/condor/execute/dir_299391/site-packages/uproot/rootio.py", line 122, in read
+    magic, fVersion = cursor.fields(source, ROOTDirectory._format1)
+  File "/var/lib/condor/execute/dir_299391/site-packages/uproot/source/cursor.py", line 46, in fields
+    return format.unpack(source.data(start, stop))
+  File "/var/lib/condor/execute/dir_299391/site-packages/uproot/source/chunked.py", line 147, in data
+    raise IndexError("indexes {0}:{1} are beyond the end of data source {2}".format(gstart + len(chunk), stop, repr(self.path)))
+IndexError: indexes 0:8 are beyond the end of data source 'root://cmseos.fnal.gov//store/group/lpccoffea/coffeabeans/NanoAODv6/nano_2018/SingleMuon/NanoTuples-2018_Run2018A-17Sep2018-v2/191210_084411/0001\
+/nano_1839.root'
+````
