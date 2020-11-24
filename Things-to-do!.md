@@ -57,4 +57,8 @@
 
 - [ ] why the Z+jets donot show up in the plots?
 
-- [ ] Kfactors are only need for LO HT binned W/Z+jets samples
+- [x] Kfactors are only need for LO HT binned W/Z+jets samples
+
+- [ ] Coarse Binning for m_T (25 -> 50 GeV)
+
+- [ ] Get event by event weights for that bin (300GeV) mT
