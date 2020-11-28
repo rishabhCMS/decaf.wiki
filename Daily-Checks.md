@@ -75,3 +75,9 @@ Traceback (most recent call last):
 IndexError: indexes 0:8 are beyond the end of data source 'root://cmseos.fnal.gov//store/group/lpccoffea/coffeabeans/NanoAODv6/nano_2018/SingleMuon/NanoTuples-2018_Run2018A-17Sep2018-v2/191210_084411/0001\
 /nano_1839.root'
 ````
+
+
+Nov 17, 2020 Tuesday: Condor Jobs submitted again
+1. same settings as before
+2. added k-factors only to Wjets JetHT
+3. removed btagging SF
