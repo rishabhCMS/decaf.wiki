@@ -77,7 +77,7 @@ IndexError: indexes 0:8 are beyond the end of data source 'root://cmseos.fnal.go
 ````
 
 
-Nov 17, 2020 Tuesday: Condor Jobs submitted again
+Nov 29, 2020 Tuesday: Condor Jobs submitted again (failed bc of kisti update)
 1. same settings as before
 2. added k-factors only to Wjets JetHT
 3. removed btagging SF
