@@ -55,10 +55,19 @@
 
 - [x] do not add k-factors to Wjets p binned samples
 
-- [ ] why the Z+jets donot show up in the plots?
+- [ ] why the Z+jets donot show up in the plots? (included in QCD)
 
 - [x] Kfactors are only need for LO HT binned W/Z+jets samples
 
 - [ ] Coarse Binning for m_T (25 -> 50 GeV)
 
 - [ ] Get event by event weights for that bin (300GeV) mT
+
+
+**Suggestions from Doug, michael, matteo on Dec 1**
+
+- [x] add btag SF with new tagger
+
+- [ ] calculate XS for the new datasets you added
+
+- [ ] somethings fishy in the mt plot
