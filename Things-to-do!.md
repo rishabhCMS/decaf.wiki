@@ -68,6 +68,6 @@
 
 - [x] add btag SF with new tagger
 
-- [ ] calculate XS for the new datasets you added
+- [x] calculate XS for the new datasets you added
 
 - [ ] somethings fishy in the mt plot
