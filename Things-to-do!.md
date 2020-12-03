@@ -68,6 +68,6 @@
 
 - [x] add btag SF with new tagger
 
-- [x] calculate XS for the new datasets you added
+- [x] calculate XS for the new datasets you added (xs calculation)[https://github.com/rishabhCMS/MonoTop-Leptonic/tree/master/WJetsLowPt_Ex#calculate-the-cross-setion-of-the-miniaod-samples-for-you-generated-the-nanoaod]
 
 - [ ] somethings fishy in the mt plot
