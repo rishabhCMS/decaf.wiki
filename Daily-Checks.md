@@ -82,3 +82,9 @@ Nov 29, 2020 Tuesday: Condor Jobs submitted again (failed bc of kisti update)
 2. added k-factors only to Wjets JetHT
 3. removed btagging SF
 > slight improvements
+
+Dec 6, 2020 Sunday: Condor Jobs submitted again
+1. removed btag SF
+2. same conditions as prev
+3. fnaleos added infornt of files in 2018.json
+>check these tomorrow
