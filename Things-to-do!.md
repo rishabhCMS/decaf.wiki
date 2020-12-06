@@ -66,7 +66,7 @@
 
 **Suggestions from Doug, michael, matteo on Dec 1**
 
-- [x] add btag SF with new tagger
+- [ ] add btag SF with new tagger (some problems with this implementation)
 
 - [x] calculate XS for the new datasets you added [xs calculation](https://github.com/rishabhCMS/MonoTop-Leptonic/tree/master/WJetsLowPt_Ex#calculate-the-cross-setion-of-the-miniaod-samples-for-you-generated-the-nanoaod)
 
