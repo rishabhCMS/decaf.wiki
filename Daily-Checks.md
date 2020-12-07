@@ -87,4 +87,9 @@ Dec 6, 2020 Sunday: Condor Jobs submitted again
 1. removed btag SF
 2. same conditions as prev
 3. fnaleos added infornt of files in 2018.json
->check these tomorrow
+>no difference observed
+
+Dec 7, 2020 Monday: Condor Jobs submitted again:
+1. same as before
+2. just removed nohem jet condition
+>Check tomorrow
