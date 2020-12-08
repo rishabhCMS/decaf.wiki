@@ -76,6 +76,7 @@
 **failed jobs from Dec7**
 
 - re-run some failed jobs
+`python run_condor.py --processor=lep_monotop_v1_2018 --metadata=2018 --dataset=EGamma____18_ --cluster=kisti`
 
 - [ ] EGamma____18__9879172_0.stderr (already running)
 
