@@ -46,7 +46,7 @@
 
 - [x] also include overflow bins in yield tables 
 
-- [ ] calculate the cross-sections using xsec analyzer
+- [x] calculate the cross-sections using xsec analyzer
 
 
 **Suggestions from Doug, michael, matteo on Nov 24**
@@ -55,7 +55,7 @@
 
 - [x] do not add k-factors to Wjets p binned samples
 
-- [ ] why the Z+jets donot show up in the plots? (included in QCD)
+- [x] why the Z+jets donot show up in the plots? (included in QCD) 
 
 - [x] Kfactors are only need for LO HT binned W/Z+jets samples
 
