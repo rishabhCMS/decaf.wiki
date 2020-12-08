@@ -79,13 +79,13 @@
 
 `python run_condor.py --processor=lep_monotop_v1_2018 --metadata=2018 --dataset=EGamma____18_ --cluster=kisti`
 
-- [ ] EGamma____18__9879172_0.stderr (already running)
+- [x] EGamma____18__9879172_0.stderr (already running)
 
-- [ ] EGamma____289__9879443_0.stderr
+- [x] EGamma____289__9879443_0.stderr
 
-- [ ] EGamma____23__9879177_0.stderr
+- [x] EGamma____23__9879177_0.stderr
 
-- [ ] EGamma____4__9879158_0.stderr
+- [x] EGamma____4__9879158_0.stderr
 
-- [ ] DYJetsToLL_M-50_HT-200to400_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8____3__9880839_0.stderr
+- [x] DYJetsToLL_M-50_HT-200to400_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8____3__9880839_0.stderr
 
