@@ -71,3 +71,19 @@
 - [x] calculate XS for the new datasets you added [xs calculation](https://github.com/rishabhCMS/MonoTop-Leptonic/tree/master/WJetsLowPt_Ex#calculate-the-cross-setion-of-the-miniaod-samples-for-you-generated-the-nanoaod)
 
 - [ ] somethings fishy in the mt plot
+
+
+**failed jobs from Dec7**
+
+- re-run some failed jobs
+
+- [ ] EGamma____18__9879172_0.stderr (already running)
+
+- [ ] EGamma____289__9879443_0.stderr
+
+- [ ] EGamma____23__9879177_0.stderr
+
+- [ ] EGamma____4__9879158_0.stderr
+
+- [ ] DYJetsToLL_M-50_HT-200to400_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8____3__9880839_0.stderr
+
