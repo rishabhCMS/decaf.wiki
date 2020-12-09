@@ -92,4 +92,9 @@ Dec 6, 2020 Sunday: Condor Jobs submitted again
 Dec 7, 2020 Monday: Condor Jobs submitted again:
 1. same as before
 2. just removed nohem jet condition
->Some jobs failed, running them again see Things to do entry 
+>Some jobs failed, Cancelled this entirey
+
+Dec 9, 2020 Wednesday: condor jobs submiited
+1. same as before
+2. btagging corrections added
+>Check these tomorrow
