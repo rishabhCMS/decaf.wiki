@@ -100,7 +100,9 @@ Dec 9, 2020 Wednesday: condor jobs submiited
 >Check these tomorrow
 
 Dec 13, 2020 Wednesday: condor jobs submiited
-btag
->Hold reason: Error from slot3@condor-wn1016.sdfarm.kr: STARTER at 134.75.127.141 failed to send file(s) to <134.75.124.127:9618>; SHADOW at 134.75.124.127 failed to write to file /cms/scratch/runiyal/decaf_nov6/decaf/analysis/hists/lep_monotop_v1_2018/WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8____46_.futures: (errno 28) No space left on device
+1. btag
+2. XS
+3. k_factor selection only for jetHT
+4. exclude jet ht events where wpt <100
 > jobs went to hold
 
