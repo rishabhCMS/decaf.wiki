@@ -104,5 +104,4 @@ Dec 13, 2020 Wednesday: condor jobs submiited
 2. XS
 3. k_factor selection only for jetHT
 4. exclude jet ht events where wpt <100
-> jobs went to hold
-
+> I think there is some problem with the btagging SF
