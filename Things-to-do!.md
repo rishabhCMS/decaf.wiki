@@ -89,3 +89,9 @@
 
 - [x] DYJetsToLL_M-50_HT-200to400_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8____3__9880839_0.stderr
 
+### Suggestions from MET+X meeting (Dec 15)
+
+- [ ] make plots for leading lepton eta, and phi before an after nohemjet
+- [ ] check XS with michal
+- [ ] after the nohemjet clarification see if the btag weights are implemented correctly
+- [ ] Check 2D plots for IS, iso, trig SF
