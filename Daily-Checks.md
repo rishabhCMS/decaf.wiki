@@ -105,3 +105,11 @@ Dec 13, 2020 Wednesday: condor jobs submiited
 3. k_factor selection only for jetHT
 4. exclude jet ht events where wpt <100
 > I think there is some problem with the btagging SF or the ttbar weights
+
+
+Suggestions from MET+X meeting (Dec 15)
+
+1. make plots for leading lepton eta, and phi before an after nohemjet
+2. check XS with michal
+3. after the nohemjet clarification see if the btag weights are implemented correctly
+4. Check 2D plots for IS, iso, trig SF
