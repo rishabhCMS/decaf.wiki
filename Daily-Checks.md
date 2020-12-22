@@ -114,7 +114,8 @@ Suggestions from MET+X meeting (Dec 15)
 3. after the nohemjet clarification see if the btag weights are implemented correctly
 4. Check 2D plots for IS, iso, trig SF
 
-Dec 15, 2020 Wednesday: condor jobs submitted
+Dec 22, 2020 Wednesday: condor jobs submitted
 1. btag
 2. added new plots for leading lep eta and phi
-3. same as before
+3. hem (JET and MET )added
+>check them tomorrow
