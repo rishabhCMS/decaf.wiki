@@ -17,6 +17,8 @@
 
 5. Stack and heap concept?
 
+https://www.springboard.com/blog/21-software-engineering-interview-questions/
+
 6. how does a heap sort work?
 
 7. Eigenvalues and Eigen vectors?
