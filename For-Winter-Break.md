@@ -14,3 +14,5 @@
 - [ ] Learn more statistics 
 
 - [ ] create a portfolio
+
+- [ ] DS interview (1. interview questions for ML and Software engineering, 2. explain one of my projects)
