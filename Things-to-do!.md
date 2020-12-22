@@ -91,7 +91,10 @@
 
 ### Suggestions from MET+X meeting (Dec 15)
 
-- [ ] make plots for leading lepton eta, and phi before an after nohemjet
-- [ ] check XS with michal
-- [ ] after the nohemjet clarification see if the btag weights are implemented correctly
+- [x] make plots for leading lepton eta, and phi before an after nohemjet 
+>after HEM jet done
+> before hemjet not done
+
+- [x] check XS with michal
+- [x] after the nohemjet clarification see if the btag weights are implemented correctly
 - [ ] Check 2D plots for IS, iso, trig SF
