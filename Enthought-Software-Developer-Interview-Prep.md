@@ -26,3 +26,5 @@ https://www.springboard.com/blog/21-software-engineering-interview-questions/
 # B. Machine Learning
 
 1. https://towardsdatascience.com/top-30-data-science-interview-questions-7dd9a96d3f5c
+
+https://stanford.edu/~shervine/teaching/cs-229/cheatsheet-machine-learning-tips-and-tricks
