@@ -114,8 +114,12 @@ Suggestions from MET+X meeting (Dec 15)
 3. after the nohemjet clarification see if the btag weights are implemented correctly
 4. Check 2D plots for IS, iso, trig SF
 
-Dec 22, 2020 Wednesday: condor jobs submitted
+Dec 22, 2020 Wednesday: condor jobs submitted with hem sele only on data in runB
 1. btag
 2. added new plots for leading lep eta and phi
 3. hem (JET and MET )added
+>terrible matching
+
+Dec 22, 2020 Wednesday: condor jobs submitted 
+1. no hem selection at all
 >check them tomorrow
