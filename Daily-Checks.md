@@ -123,5 +123,6 @@ Dec 22, 2020 Wednesday: condor jobs submitted with hem sele only on data in runB
 Dec 23-28, 2020 Wednesday: condor jobs submitted 
 1. no hem selection at all (non noticable change)dec 22
 2. hem sel applied (non noticable change) dec 24
-3 hel sel + changed XS of wjet wpt50-100 =3285 (going on) dec 25
+3 hel sel + changed XS of wjet wpt50-100 =3285 (non-noticiable change) dec 25
+4. hem sel + new XS from xsgen analyzer + trigg sf from sunil
 >check them tomorrow
