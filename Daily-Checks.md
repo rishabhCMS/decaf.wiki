@@ -129,5 +129,5 @@ Dec 23-28, 2020 Wednesday: condor jobs submitted
 6. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file
 >check them tomorrow
 
-new: git pull from here
+new: git pull from here https://github.com/rishabhCMS/decaf/commit/5efe61e4b33415a37cbc3ad6511c8de84629a1ac
 and reprodiuce
