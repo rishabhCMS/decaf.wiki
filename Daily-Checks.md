@@ -128,3 +128,6 @@ Dec 23-28, 2020 Wednesday: condor jobs submitted
 5. hem sel + new XS from xsgen analyzer + trigg sf from sunil + no btag (non-noticeable change bcpf XS) dec28
 6. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file
 >check them tomorrow
+
+new: git pull from here
+and reprodiuce
