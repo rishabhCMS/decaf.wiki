@@ -122,8 +122,9 @@ Dec 22, 2020 Wednesday: condor jobs submitted with hem sele only on data in runB
 
 Dec 23-28, 2020 Wednesday: condor jobs submitted 
 1. no hem selection at all (terrible matching)dec 22
-2. hem sel applied (non noticable change with xs gen xs) dec 24
-3 hel sel + changed XS of wjet wpt50-100 =3285 (non-noticiable change bcpf XS) dec 25
-4. hem sel + new XS from xsgen analyzer + trigg sf from sunil (non-noticiable change bcpf XS) dec27
-5. hem sel + new XS from xsgen analyzer + trigg sf from sunil + no btag
+2. hem sel applied (non noticeable change with xs gen xs) dec 24
+3 hel sel + changed XS of wjet wpt50-100 =3285 (non-noticeable change bcpf XS) dec 25
+4. hem sel + new XS from xsgen analyzer + trigg sf from sunil (non-noticeable change bcpf XS) dec27
+5. hem sel + new XS from xsgen analyzer + trigg sf from sunil + no btag (non-noticeable change bcpf XS) dec28
+6. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file
 >check them tomorrow
