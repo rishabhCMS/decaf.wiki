@@ -127,7 +127,8 @@ Dec 23-28, 2020 Wednesday: condor jobs submitted
 4. hem sel + new XS from xsgen analyzer + trigg sf from sunil (non-noticeable change bcpf XS) dec27
 5. hem sel + new XS from xsgen analyzer + trigg sf from sunil + no btag (non-noticeable change bcpf XS) dec28
 6. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file (non-noticeable but abe to reproduce electron channel) dec28
-7. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file + hemmet removed
+7. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file + hemmet removed  (slight improvement) dec29
+8. hem sel + new XS from xsgen analyzer + trigg sf from sunil + no btag + ols corrections file + hemmet removed
 >check them tomorrow
 
 new: git pull from here https://github.com/rishabhCMS/decaf/commit/5efe61e4b33415a37cbc3ad6511c8de84629a1ac
