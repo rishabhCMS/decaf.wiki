@@ -126,7 +126,7 @@ Dec 23-28, 2020 Wednesday: condor jobs submitted
 3 hel sel + changed XS of wjet wpt50-100 =3285 (non-noticeable change bcpf XS) dec 25
 4. hem sel + new XS from xsgen analyzer + trigg sf from sunil (non-noticeable change bcpf XS) dec27
 5. hem sel + new XS from xsgen analyzer + trigg sf from sunil + no btag (non-noticeable change bcpf XS) dec28
-6. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file (non-noticeable change bcpf XS) dec28
+6. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file (non-noticeable but abe to reproduce electron channel) dec28
 7. hem sel + new XS from xsgen analyzer + trigg sf from me + no btag + ols corrections file + hemmet removed
 >check them tomorrow
 
