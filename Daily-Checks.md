@@ -147,3 +147,5 @@ Jan 6, 2020
 2. this has a Json file "_2018.json" which has corrupt root files reoved
 3. a utility function call "validate.py" python validate.pt -f 2018.json for removing corrupt root files 
 4. the processor has a new cut where delta_phi is now abs(delta_phi) 
+5. old XS
+>check tomorrow
