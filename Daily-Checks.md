@@ -142,4 +142,8 @@ Jan 5,2020
 ref this branch for changes
 https://github.com/rishabhCMS/decaf/blob/8904884ffc7e6756b0993ee4813769bf7ebcac59/analysis/processors/leptonic_Nov6_V1.py
 
-
+Jan 6, 2020
+1. created a new branch Test-1
+2. this has a Json file "_2018.json" which has corrupt root files reoved
+3. a utility function call "validate.py" python validate.pt -f 2018.json for removing corrupt root files 
+4. the processor has a new cut where delta_phi is now abs(delta_phi) 
