@@ -148,4 +148,13 @@ Jan 6, 2020
 3. a utility function call "validate.py" python validate.pt -f 2018.json for removing corrupt root files 
 4. the processor has a new cut where delta_phi is now abs(delta_phi) 
 5. old XS
->check tomorrow
+>looks fine
+
+
+Jan 8, 2020
+1. created a new branch Test-1
+2. this has a Json file "_2018.json" which has corrupt root files reoved
+3. a utility function call "validate.py" python validate.pt -f 2018.json for removing corrupt root files 
+4. the processor has a new cut where delta_phi is now abs(delta_phi) 
+5. new XS, no pho sel removed no hem met sel removed
+> better than previous
