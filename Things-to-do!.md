@@ -117,6 +117,7 @@
 
 > mT SHAPE DISTRIBUTION IS BADLY MODELED
 
+> CURRENTLY USING pfMET, MIGHT CONSIDER PUPPI MET IF THE DELTA_R MISMATCH IS SOLVED
 
 > here is the link to the MET Phi corrections: https://twiki.cern.ch/twiki/bin/viewauth/CMS/MissingETRun2Corrections#xy_Shift_Correction_MET_phi_modu
 The things under the first bullet point should be the relevant ones
