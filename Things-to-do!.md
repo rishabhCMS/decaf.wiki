@@ -100,7 +100,7 @@
 - [ ] Check 2D plots for IS, iso, trig SF
 
 
-### Suggestions from MET+X meeting (Jan 12)
+### Suggestions from MET+X meeting (Jan 12) [at this point the plots agree with Michael]
 
 - the delta_r(loose e, leading jet) in the range (0,1.7) looks very bad, which also happens to be signal region
 
