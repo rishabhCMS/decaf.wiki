@@ -102,15 +102,26 @@
 
 ### Suggestions from MET+X meeting (Jan 12) [at this point the plots agree with Michael]
 
-- the delta_r(loose e, leading jet) in the range (0,1.7) looks very bad, which also happens to be signal region
+- the delta_r(loose e, leading jet) in the range (0,1.7) looks very bad.
+>happens to be signal region
+
+> may occur bc of the fake electrons (not sure of the source)
+
+> What is soft b?
+
+>
 
 - [ ] plot before and after for kinematic variable (pt,eta, phi) with the delta_r(leading jet, lepton) <1.7
 
 - [ ] met phi oscillations (suggestion from Michael)
 
->here is the link to the MET Phi corrections: https://twiki.cern.ch/twiki/bin/viewauth/CMS/MissingETRun2Corrections#xy_Shift_Correction_MET_phi_modu
+> mT SHAPE DISTRIBUTION IS BADLY MODELED
+
+
+> here is the link to the MET Phi corrections: https://twiki.cern.ch/twiki/bin/viewauth/CMS/MissingETRun2Corrections#xy_Shift_Correction_MET_phi_modu
 The things under the first bullet point should be the relevant ones
->As far as I can see one only needs the original MET object, the run number and the year and some flags. I think this should all be available in NanoAOD. The only thing where I'm not sure is the number of primary vertices, but naively I would expect this to be present as well since It's a common variable to check the pileup reweighting for example
+
+> As far as I can see one only needs the original MET object, the run number and the year and some flags. I think this should all be available in NanoAOD. The only thing where I'm not sure is the number of primary vertices, but naively I would expect this to be present as well since It's a common variable to check the pileup reweighting for example
 
 - [ ] while plotting also plot overflow bins
 
