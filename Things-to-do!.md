@@ -111,7 +111,7 @@
 
 >
 
-- [ ] plot before and after for kinematic variable (pt,eta, phi) with the delta_r(leading jet, lepton) <1.7
+- [x] plot before and after for kinematic variable (pt,eta, phi) with the delta_r(leading jet, lepton) <1.7
 
 - [ ] met phi oscillations (suggestion from Michael)
 
@@ -124,7 +124,13 @@ The things under the first bullet point should be the relevant ones
 
 > As far as I can see one only needs the original MET object, the run number and the year and some flags. I think this should all be available in NanoAOD. The only thing where I'm not sure is the number of primary vertices, but naively I would expect this to be present as well since It's a common variable to check the pileup reweighting for example
 
-- [ ] while plotting also plot overflow bins
+- [x] while plotting also plot overflow bins
 
-- [ ] SingleMuon datasets some files are corrupt
+- [x] SingleMuon datasets some files are corrupt
 
+
+### Suggestions from MET+X meeting (Feb 2)
+
+- [ ] Calculate Signal Efficiency for IsoMu24 and Mu50 for the following samples
+
+> (2000,150),(2000,500),(1500, 750) 
