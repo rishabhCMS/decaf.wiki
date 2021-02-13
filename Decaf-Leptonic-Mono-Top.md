@@ -89,7 +89,8 @@ voms-proxy-init --rfc --voms cms -valid 192:00
 2. a. **Packing files into packs of 32 for 2018** **[lpc cluster]**
 
 ````console
-[runiyal@ui20 analysis]$ python pack.py -y 2018 -p 32  #packs are done on lpc cluster 
+[LPC analysis]$ python pack.py -y 2018 -p 32  #packs are done on lpc cluster 
+[LPC analysis]$ python pack.py -y signal2018 -p 32  #packs are done on lpc cluster
 ````
    b. Push changes to github
 ````console
