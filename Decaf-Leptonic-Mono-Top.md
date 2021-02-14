@@ -194,3 +194,16 @@ Now there are two methods
 
         Method 1: go to your local browser and in the address bar type "127.0.0.1:9009" and enter the token number 
         Method 2. Copy paste on of the links you see after executing "jupyter notebook list"
+## 5. **Commands for signal samples**
+
+    ````console
+    [runiyal@ui20 analysis]$ git pull
+    [runiyal@ui20 analysis]$ python util/ids.py
+    [runiyal@ui20 analysis]$ python util/common.py
+    [runiyal@ui20 analysis]$ python util/correction.py
+    [runiyal@ui20 analysis]$ python processors/signal_eff.py -y 2018
+    [runiyal@ui20 analysis]$ python run_condor.py --processor=signal_eff2018 --metadata=signal2018 --cluster=kisti -t -x
+    [runiyal@ui20 analysis]$ python reduce_condor.py -f hists/signal_eff2018 -c kisti -t -x
+    [runiyal@ui20 analysis]$ python merge_condor.py -f hists/signal_eff2018 -c kisti -t -x
+    [runiyal@ui20 analysis]$ No scaling needed
+    ````
