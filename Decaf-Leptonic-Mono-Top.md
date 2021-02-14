@@ -90,7 +90,7 @@ voms-proxy-init --rfc --voms cms -valid 192:00
 
 ````console
 [LPC analysis]$ python pack.py -y 2018 -p 32  #packs are done on lpc cluster 
-[LPC analysis]$ python pack.py -y signal2018 -p 32  #packs are done on lpc cluster
+[LPC analysis]$ python pack.py -y 2018 -p 32  #packs are done on lpc cluster
 ````
    b. Push changes to github
 ````console
