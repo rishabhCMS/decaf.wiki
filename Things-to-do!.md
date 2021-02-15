@@ -131,6 +131,6 @@ The things under the first bullet point should be the relevant ones
 
 ### Suggestions from MET+X meeting (Feb 2)
 
-- [ ] Calculate Signal Efficiency for IsoMu24 and Mu50 for the following samples
+- [x] Calculate Signal Efficiency for IsoMu24 and Mu50 for the following samples
 
-> (2000,150),(2000,500),(1500, 750) 
+> (2000,150),(2000,500),(1495, 750) 
