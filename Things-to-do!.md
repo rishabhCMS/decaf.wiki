@@ -134,3 +134,9 @@ The things under the first bullet point should be the relevant ones
 - [x] Calculate Signal Efficiency for IsoMu24 and Mu50 for the following samples
 
 > (2000,150),(2000,500),(1495, 750) 
+
+### Suggestions from Technical Chat meeting (Feb 16)
+
+- [ ] instead of Nosel: use the events containing muons coming from w and t
+
+- [ ] also, calculate the trigger efficiency for (Mu50 or IsoMu24)
