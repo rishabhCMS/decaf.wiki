@@ -196,7 +196,7 @@ Now there are two methods
         Method 2. Copy paste on of the links you see after executing "jupyter notebook list"
 ## 5. **Commands for signal samples**
 
-    ````console
+````console
     [runiyal@ui20 analysis]$ git pull
     [runiyal@ui20 analysis]$ python util/ids.py
     [runiyal@ui20 analysis]$ python util/common.py
@@ -206,4 +206,4 @@ Now there are two methods
     [runiyal@ui20 analysis]$ python reduce_condor.py -f hists/signal_eff2018 -c kisti -t -x
     [runiyal@ui20 analysis]$ python merge_condor.py -f hists/signal_eff2018 -c kisti -t -x
     [runiyal@ui20 analysis]$ No scaling needed
-    ````
+````
