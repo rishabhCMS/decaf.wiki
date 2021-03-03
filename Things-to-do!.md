@@ -137,6 +137,10 @@ The things under the first bullet point should be the relevant ones
 
 ### Suggestions from Technical Chat meeting (Feb 16)
 
-- [ ] instead of Nosel: use the events containing muons coming from w and t
+- [x] instead of Nosel: use the events containing muons coming from w and t
 
-- [ ] also, calculate the trigger efficiency for (Mu50 or IsoMu24)
+- [x] also, calculate the trigger efficiency for (Mu50 or IsoMu24)
+
+### Suggestions from Technical Chat meeting (March 2)
+
+- [ ] Use Tag and probe to find SF for IsoMu24orMu50 Single Muon Triggers
