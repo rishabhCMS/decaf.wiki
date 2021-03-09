@@ -144,3 +144,8 @@ The things under the first bullet point should be the relevant ones
 ### Suggestions from Technical Chat meeting (March 2)
 
 - [ ] Use Tag and probe to find SF for IsoMu24orMu50 Single Muon Triggers
+
+
+### Suggestions from Technical Chat meeting (March 9)
+
+- [ ] Calculate Efficencies for Single Electron Trigger
