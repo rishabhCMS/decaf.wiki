@@ -1,7 +1,7 @@
 # This page will contain the statistical topics related to particle Physics from Glenn Cowan letures
 
-http://www.pp.rhul.ac.uk/~cowan/stat_course.html
-
+Course Website: http://www.pp.rhul.ac.uk/~cowan/stat_course.html
+book: http://www.sherrytowers.com/cowan_statistical_data_analysis.pdf
 ## Week 4
 
 - [ ] Hypothesis Tests
