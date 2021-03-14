@@ -149,3 +149,9 @@ The things under the first bullet point should be the relevant ones
 ### Suggestions from Technical Chat meeting (March 9)
 
 - [ ] Calculate Efficencies for Single Electron Trigger
+
+presentation which needs comments
+
+https://docs.google.com/presentation/d/1mPXGVN2ObPNWaOcY7R6eN0LfQTYtYfn7CvT-5l9Yuys/edit?usp=sharing
+
+- [ ] look for comments in the slides
