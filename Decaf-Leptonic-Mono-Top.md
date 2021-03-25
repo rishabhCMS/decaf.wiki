@@ -201,7 +201,7 @@ Now there are two methods
     [runiyal@ui20 analysis]$ python util/ids.py
     [runiyal@ui20 analysis]$ python util/common.py
     [runiyal@ui20 analysis]$ python util/corrections.py
-    [runiyal@ui20 analysis]$ python processors/signal_eff.py -y 2018
+    [runiyal@ui20 analysis]$ python processors/signal_eff_SingleMu_trigg.py  -y 2018
     [runiyal@ui20 analysis]$ python run_condor.py --processor=signal_eff2018 --metadata=signal2018 --cluster=kisti -t -x
     [runiyal@ui20 analysis]$ python reduce_condor.py -f hists/signal_eff2018 -c kisti -t -x
     [runiyal@ui20 analysis]$ python merge_condor.py -f hists/signal_eff2018 -c kisti -t -x
