@@ -27,3 +27,10 @@ gifsicle --delay=50 *.gif --loopcount=infinite --output OUT.gif
 FILES=*.png
 for i in $FILES; do convert $i $i.gif; rm $i; done
 ````
+
+## 4. Stop a jupyter NB Port
+
+````console
+#to stop port 8080
+jupyter notebook stop 8080
+````
