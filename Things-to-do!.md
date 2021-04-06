@@ -155,3 +155,11 @@ presentation which needs comments
 https://docs.google.com/presentation/d/1mPXGVN2ObPNWaOcY7R6eN0LfQTYtYfn7CvT-5l9Yuys/edit?usp=sharing
 
 - [ ] look for comments in the slides
+
+### Comments from Min and Jan about the Spark tnp
+
+- [ ] Why are we not moving to UL?
+
+- [ ] Are we using tuneP in our analysis?
+
+- [ ] TnP trees for 2018 are produced using beta version of the Muon POG nTupler so, it will take a few weeks to make them available with all the branches
