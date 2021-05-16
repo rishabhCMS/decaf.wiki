@@ -9,6 +9,7 @@ in the testConfig.py edit the name of the dataset
 in the miniaod2018.txt add the name of the dataset
 
 ````python
+export SCRAM_ARCH=slc6_amd64_gcc700
 crab submit --config=testConfig.py --dryrun
 #get the value of n from this and use as a -n argument 
 #Data.unitsPerJob = 20160
