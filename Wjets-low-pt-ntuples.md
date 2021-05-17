@@ -22,6 +22,8 @@ Data.totalUnits = 119033115
 python crab.py -p mc_NANO_2016.py -o /store/user/runiyal/nano2016 -t NanoTuples-2016 -i miniaod2016.txt  --send-external -s EventAwareLumiBased -n 20425 --work-area crab_projects_mc_new_2016 --dryrun
 
 crab status -d crab_projects_mc_new_2016/crab_WJetsToLNu_Wpt-50To100_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8-ext1
+
+https://monit-grafana.cern.ch/d/cmsTMDetail/cms-task-monitoring-task-view?orgId=11&var-user=runiyal&var-task=210517_133728%3Aruniyal_crab_WJetsToLNu_Wpt-50To100_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8-ext1&from=1621255048000&to=now
 ````
 
 ******************************************************************************************************
