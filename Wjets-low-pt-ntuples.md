@@ -1,6 +1,30 @@
 ## 1. a. adding new samples to to be processed in crab
 
 ******************************************************************************************************
+**`/WJetsToLNu_Wpt-50To100_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8/RunIISummer16MiniAODv3-PUMoriond17_94X_mcRun2_asymptotic_v3_ext1-v2/MINIAODSIM`**
+******************************************************************************************************
+
+in the testConfig.py edit the name of the dataset
+
+in the miniaod2018.txt add the name of the dataset
+
+````python
+export SCRAM_ARCH=slc6_amd64_gcc700
+crab submit --config=testConfig.py --dryrun
+For ~480 minute jobs, use:
+Data.unitsPerJob = 20425
+You will need to submit a new task
+Data.totalUnits = 119033115
+
+
+
+
+python crab.py -p mc_NANO_2016.py -o /store/user/runiyal/nano2016 -t NanoTuples-2016 -i miniaod2016.txt  --send-external -s EventAwareLumiBased -n 20425 --work-area crab_projects_mc_new_2016 --dryrun
+
+crab status -d crab_projects_mc_new_2016/crab_WJetsToLNu_Wpt-50To100_TuneCUETP8M1_13TeV-amcatnloFXFX-pythia8-ext1
+````
+
+******************************************************************************************************
 **`/WJetsToLNu_Pt-50To100_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIIAutumn18MiniAOD-102X_upgrade2018_realistic_v15-v1/MINIAODSIM`**
 ******************************************************************************************************
 
