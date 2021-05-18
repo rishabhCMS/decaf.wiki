@@ -2,6 +2,8 @@
 
 - [ ] 2016 WJets low pt samples (0-50, 50-100) jet HT 70-100 [location: /eos/uscms/user/runiyal/nano2016]
 
+- [ ] Calculate cross-sections for these samples
+
 - [ ] 2018 Wjets low pT samples (50-100) [Location: /eos/uscms/user/runiyal/nano2018]
 
 
