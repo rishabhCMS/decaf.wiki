@@ -225,11 +225,11 @@ Now there are two methods
 ## 5. **Commands for creating a [python virtual env](https://realpython.com/python-virtual-environments-a-primer/) for updated coffea version**
 
 ````console
-$ pip install virtualenv
-# Python 3
-$ python3 -m venv env_coffea_plotting
-$ pip install uproot3 uproot awkward0 awkward
-$ pip install coffea
-$ source /env_coffea_plotting/bin/activate
-$ deactivate 
+    $ pip install virtualenv
+    # Python 3
+    $ python3 -m venv env_coffea_plotting
+    $ pip install uproot3 uproot awkward0 awkward
+    $ pip install coffea
+    $ source /env_coffea_plotting/bin/activate
+    $ deactivate 
 ````
