@@ -186,7 +186,7 @@ scp -r -P 4280 runiyal@ui20.sdfarm.kr:/cms/scratch/runiyal/decaf_nov6/decaf/anal
     rishabh@uniyal:~$ ssh -p 4280 -L 9009:localhost:9009 runiyal@ui20.sdfarm.kr                            
     [runiyal@ui20 ~]$ cd ../../scratch/runiyal/decaf
     [runiyal@ui20 decaf]$ source env_lcg.sh
-    [runiyal@ui20 decaf]$ jupyter notebook --no-browser --port=9009 --ip 127.0.0.1 &>./start_jupyter.log &
+    [runiyal@ui20 decaf]$ jupyter notebook --ip=127.0.0.1 --port=9099
     [runiyal@ui20 decaf]$ jupyter notebook list
     ````
 
