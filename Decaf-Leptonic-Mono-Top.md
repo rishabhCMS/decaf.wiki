@@ -241,7 +241,7 @@ Now there are two methods
     $ python convert_txt_to_json.py -p 5 -y 2018
 
     ````  
-#HIP Problem (2016)
+# HIP Problem (2016)
 
     High energy deposition in the bulk of the SiStrip sensors can cause a temporary saturation of the APV25 front-end chip and introduce significant dead-time into the detector readout system.
     The High Energy Deposition can be caused by inelastic interactions between hadrons and the nuclei of silicon sensors producing fragments that highly ionize the sensor: These particles are generally referred to as Highly Ionizing Particles.
