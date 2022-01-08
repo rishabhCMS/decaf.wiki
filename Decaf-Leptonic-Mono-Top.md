@@ -251,3 +251,4 @@ Now there are two methods
     VFP: Preamplifier Feedback Voltage Bias
 
 Detailed explanation of this effect: Master thesis of Markéta JANSOVÁ: https://cds.cern.ch/record/2647308/files/CERN-THESIS-2018-242.pdf 
+https://github.com/cms-sw/cmssw/blob/master/SimGeneral/MixingModule/python/SiStripSimParameters_cfi.py#L130
