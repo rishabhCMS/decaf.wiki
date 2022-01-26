@@ -20,7 +20,8 @@ RooRealVar *mT_mass = (RooRealVar*) wspace->var("mT");
 plot = mT_mass->frame();
 monotop_data->plotOn(plot,RooFit::Binning(10));
 plot->Draw();
-can->Update();
-can->Draw();
-
+#throws some error and instead saves the canvas as c1
+c1->Update();
+c1->Draw();
+c1.SaveAs("mt.pdf")
 ```` 
