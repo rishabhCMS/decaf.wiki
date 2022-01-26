@@ -23,5 +23,26 @@ plot->Draw();
 #throws some error and instead saves the canvas as c1
 c1->Update();
 c1->Draw();
-c1.SaveAs("mt.pdf")
+c1->SaveAs("mt.pdf")
 ```` 
+
+# 3. Plotting multiple variables from the workspace
+
+````console
+TFile *file = TFile::Open("ControlRegionModel.root");
+RooWorkspace *wspace = (RooWorkspace*) file->Get("ControlRegionModel");
+wspace->Print("v");
+RooDataHist *monotop_wjete_MC = (RooDataHist*) wspace->data("wjete_wjetsMC");
+RooDataHist *monotop_wjete_btagup_MC = (RooDataHist*) wspace->data("wjete_wjetsMC_btag2018Up");
+RooDataHist *monotop_wjete_btagdo_MC = (RooDataHist*) wspace->data("wjete_wjetsMC_btag2018Down");
+RooRealVar *mT_mass = (RooRealVar*) wspace->var("mT");
+plot = mT_mass->frame();
+monotop_wjete_MC->plotOn(plot,RooFit::Binning(20));
+monotop_wjete_btagup_MC->plotOn(plot,RooFit::Binning(20), RooFit::LineColor(kGreen));
+monotop_wjete_btagdo_MC->plotOn(plot,RooFit::Binning(20), RooFit::LineColor(kBlue));
+plot->Draw();
+c1->Update();
+c1->Draw();
+c1.SaveAs("mt.pdf")
+c1->SaveAs("mt.pdf")
+````
