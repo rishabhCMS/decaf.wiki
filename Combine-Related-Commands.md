@@ -20,5 +20,7 @@ RooRealVar *mT_mass = (RooRealVar*) wspace->var("mT");
 plot = mT_mass->frame();
 monotop_data->plotOn(plot,RooFit::Binning(10));
 plot->Draw();
+can->Update();
+can->Draw();
 
 ```` 
