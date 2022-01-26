@@ -8,3 +8,17 @@ ControlRegionModel->var("mT")->Print()
 ````
 
 https://cms-analysis.github.io/HiggsAnalysis-CombinedLimit/part5/roofit/
+
+# 2. Trying to plot something from RooWorkSpace
+
+````console
+TFile *file = TFile::Open("ControlRegionModel.root");
+RooWorkspace *wspace = (RooWorkspace*) file->Get("ControlRegionModel");
+wspace->Print("v");
+RooDataHist *monotop_data = (RooDataHist*) wspace->data("wjete_data_obs");
+RooRealVar *mT_mass = (RooRealVar*) wspace->var("mT");
+plot = mT_mass->frame();
+monotop_data->plotOn(plot,RooFit::Binning(10));
+plot->Draw();
+
+```` 
