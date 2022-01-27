@@ -1,3 +1,17 @@
+# 0. Opening a generic rooWorkspace
+````console
+root -l
+TFile *file = TFile::Open("workspace_part2.root");
+file->ls();
+# get the name of the workspace with the previous command
+
+RooWorkspace *wspace = (RooWorkspace*) file->Get("w"); #here w is the name of the workspace
+
+# print the workspace
+wspace->Print("v");
+````
+
+
 # 1. Opening a RooWorkspace
 
 ````console
