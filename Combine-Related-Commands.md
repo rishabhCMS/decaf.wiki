@@ -60,3 +60,11 @@ c1->Draw();
 c1.SaveAs("mt.pdf")
 c1->SaveAs("mt.pdf")
 ````
+
+# 4. inspecting a RootTDirectory()
+````console
+root -l
+TFile *f = TFile::Open("datacard_part2.shapes.root");
+TDirectory *f2 = (TDirectory*)f->Get("signal_region;1");
+f2->cd();
+.ls
