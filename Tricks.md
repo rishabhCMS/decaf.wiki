@@ -19,7 +19,16 @@ h.Draw('colz')
 c1.Print('sf_mu.png')
 ````
 
-## 3. create gif using gifsicle
+## 3. Plotting a 2d hist in root
+````console
+f1 = ROOT.TFile.Open('../data/trigger_eff/EfficienciesAndSF_2018Data_AfterMuonHLTUpdate.root')
+h = f1.Get('grSF1D_0')
+c1 = ROOT.TCanvas()
+h.Draw('A*') # for TGraphErrors
+c1.Print('sf_mu.png')
+````
+
+## 4. create gif using gifsicle
 ````console
 convert test1.png test1.gif # conver image to gif
 gifsicle --delay=50 *.gif --loopcount=infinite --output OUT.gif
@@ -28,7 +37,7 @@ FILES=*.png
 for i in $FILES; do convert $i $i.gif; rm $i; done
 ````
 
-## 4. Stop a jupyter NB Port
+## 5. Stop a jupyter NB Port
 
 ````console
 #to stop port 8080
