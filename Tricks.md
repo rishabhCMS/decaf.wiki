@@ -43,3 +43,10 @@ for i in $FILES; do convert $i $i.gif; rm $i; done
 #to stop port 8080
 jupyter notebook stop 8080
 ````
+
+## 6. change file names
+
+````console
+rename  's/.txt/.jersf.txt/' *
+rename  's/<what you want to replace>/<with you want to replace>/' *
+````
