@@ -68,3 +68,23 @@ TFile *f = TFile::Open("datacard_part2.shapes.root");
 TDirectory *f2 = (TDirectory*)f->Get("signal_region;1");
 f2->cd();
 .ls
+````
+
+# 5. Commands on Lxplus for combined limits
+````console
+##on kisti for model making
+python models/Leptonic_UL_ttbare.py -y 2018
+#push changes to git repo
+#pull changes in lxplus
+
+python render.py -m test2018
+text2workspace.py ttbare.txt  -o workspace_ttbare.root
+##s+b fit diagnostics
+combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 1 --minos=all
+## diffNuisances
+python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnosticsTest.root --all
+## b-only fit diagnostics
+combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 0 --minos=all
+## diffNuisances
+python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnosticsTest.root --all
+````
