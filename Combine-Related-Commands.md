@@ -75,9 +75,17 @@ f2->cd();
 ##on kisti for model making
 python models/Leptonic_UL_ttbare.py -y 2018
 #push changes to git repo
-#pull changes in lxplus
+#pull changes in lxplus decaf repo
 
+#at lxplus
+cd /afs/cern.ch/work/r/runiyal/combine/
+export SCRAM_ARCH=slc7_amd64_gcc700
+cd CMSSW_10_2_13/src
+cmsenv
+
+cd decaf/analysis
 python render.py -m test2018
+cd datacards/test2018
 text2workspace.py ttbare.txt  -o workspace_ttbare.root
 ##s+b fit diagnostics
 combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 1 --minos=all
