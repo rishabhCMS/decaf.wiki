@@ -88,11 +88,11 @@ python render.py -m test2018
 cd datacards/test2018
 text2workspace.py ttbare.txt  -o workspace_ttbare.root
 ##s+b fit diagnostics
-combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 1 --minos=all
+combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 1 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
 ## diffNuisances
 python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnosticsTest.root --all
 ## b-only fit diagnostics
-combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 0 --minos=all
+combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
 ## diffNuisances
 python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnosticsTest.root --all
 ````
