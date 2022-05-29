@@ -84,7 +84,7 @@ cd CMSSW_10_2_13/src
 cmsenv
 
 cd decaf/analysis
-python render.py -m test2018
+python render.py -m test_ttbare2018
 cd datacards/test2018
 text2workspace.py ttbare.txt  -o workspace_ttbare.root
 ##s+b fit diagnostics
