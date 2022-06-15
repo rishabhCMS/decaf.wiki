@@ -95,4 +95,7 @@ python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnost
 combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
 ## diffNuisances
 python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnosticsTest.root --all
+
+#plot pulls
+python ../../../../HiggsAnalysis/CombinedLimit//test/diffNuisances.py fitDiagnostics.Test.root --sortBy=impact -g Plot_2018.root
 ````
