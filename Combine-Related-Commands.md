@@ -73,7 +73,7 @@ f2->cd();
 # 5. Commands on Lxplus for combined limits
 ````console
 ##on kisti for model making
-python models/Leptonic_UL_ttbare.py -y 2018
+ python models/Leptonic_UL_ttbare.py -y 2018 -f UL_lep_monotop_v1_test_2018 
 #push changes to git repo
 #pull changes in lxplus decaf repo
 
