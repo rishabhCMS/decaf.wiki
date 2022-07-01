@@ -99,3 +99,5 @@ python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnost
 #plot pulls
 python ../../../../HiggsAnalysis/CombinedLimit//test/diffNuisances.py fitDiagnostics.Test.root --sortBy=impact -g Plot_2018.root
 ````
+
+https://gist.github.com/stwunsch/19b6f1daf56c9f59b204ccba402d2d18
