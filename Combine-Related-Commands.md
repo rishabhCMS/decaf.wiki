@@ -101,3 +101,12 @@ python ../../../../HiggsAnalysis/CombinedLimit//test/diffNuisances.py fitDiagnos
 ````
 
 https://gist.github.com/stwunsch/19b6f1daf56c9f59b204ccba402d2d18
+
+# 6. Commands on Lxplus for plotting pulls
+```` console
+root [0] const char* ext = "png";
+root [1] TFile* f1 = TFile::Open("Plot_2018.root");
+root [2] TCanvas* nuisances = (TCanvas*)f1->Get("nuisances");
+root [3] TH1F* h = (TH1F*)nuisances->GetPrimitive("prefit_nuisancs");
+root [4] h->SetTitle("2018 Pulls");
+root [5] nuisances->Print();
