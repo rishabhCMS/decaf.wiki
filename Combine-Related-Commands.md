@@ -97,7 +97,7 @@ combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 0 --minos=
 python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnosticsTest.root --all
 
 #plot pulls
-python ../../../../HiggsAnalysis/CombinedLimit//test/diffNuisances.py fitDiagnostics.Test.root --sortBy=impact -g Plot_2018.root
+python ../../../../HiggsAnalysis/CombinedLimit//test/diffNuisances.py fitDiagnosticsTest.root --sortBy=impact -g Plot_2018.root --all
 ````
 
 https://gist.github.com/stwunsch/19b6f1daf56c9f59b204ccba402d2d18
