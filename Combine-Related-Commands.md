@@ -110,3 +110,9 @@ root [2] TCanvas* nuisances = (TCanvas*)f1->Get("nuisances");
 root [3] TH1F* h = (TH1F*)nuisances->GetPrimitive("prefit_nuisancs");
 root [4] h->SetTitle("2018 Pulls");
 root [5] nuisances->Print();
+
+````console
+combine -M FitDiagnostics workspace_combined.root --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
+python ../../macros/diffNuisances.py fitDiagnosticsTest.root  -g Plot_asimov.root --all
+
+````
