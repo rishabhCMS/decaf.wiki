@@ -90,14 +90,14 @@ text2workspace.py ttbare.txt  -o workspace_ttbare.root
 ##s+b fit diagnostics
 combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 1 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
 ## diffNuisances
-python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnosticsTest.root --all
+python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnostics.root --all
 ## b-only fit diagnostics
 combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
 ## diffNuisances
-python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnosticsTest.root --all
+python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnostics.root --all
 
 #plot pulls
-python ../../../../HiggsAnalysis/CombinedLimit//test/diffNuisances.py fitDiagnosticsTest.root --sortBy=impact -g Plot_2018.root --all
+python ../../../../HiggsAnalysis/CombinedLimit//test/diffNuisances.py fitDiagnostics.root --sortBy=impact -g Plot_2018.root --all
 ````
 
 https://gist.github.com/stwunsch/19b6f1daf56c9f59b204ccba402d2d18
@@ -113,6 +113,10 @@ root [5] nuisances->Print();
 
 ````console
 combine -M FitDiagnostics workspace_combined.root --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
-python ../../macros/diffNuisances.py fitDiagnosticsTest.root  -g Plot_asimov.root --all
+python ../../macros/diffNuisances.py fitDiagnostics.root  -g Plot_asimov.root --all
 
+````
+
+````console
+combineCards.py ttbare2018.txt ttbarm2018.txt wjetm2018.txt wjete2018.txt ttbare2017.txt ttbarm2017.txt wjete2017.txt wjetm2017.txt wjete2016postVFP.txt wjetm2016postVFP.txt ttbarm2016postVFP.txt ttbare2016postVFP.txt wjete2016preVFP.txt wjetm2016preVFP.txt ttbarm2016preVFP.txt ttbare2016preVFP.txt > combined.txt
 ````
