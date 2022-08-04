@@ -119,4 +119,7 @@ python ../../macros/diffNuisances.py fitDiagnostics.root  -g Plot_asimov.root --
 
 ````console
 combineCards.py ttbare2018.txt ttbarm2018.txt wjetm2018.txt wjete2018.txt ttbare2017.txt ttbarm2017.txt wjete2017.txt wjetm2017.txt wjete2016postVFP.txt wjetm2016postVFP.txt ttbarm2016postVFP.txt ttbare2016postVFP.txt wjete2016preVFP.txt wjetm2016preVFP.txt ttbarm2016preVFP.txt ttbare2016preVFP.txt > combined.txt
+
+
+combine -M AsymptoticLimits workspace.root -m 125 --run expected --expectSignal 1
 ````
