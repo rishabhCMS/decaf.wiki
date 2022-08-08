@@ -122,4 +122,8 @@ combineCards.py ttbare2018.txt ttbarm2018.txt wjetm2018.txt wjete2018.txt ttbare
 
 
 combine -M AsymptoticLimits workspace.root -m 125 --run expected --expectSignal 1
+
+
+python model_rendering.py -y 2018 -c sig # for rendering all sig 
+python model_rendering.py -y 2018 -c bkg # for redeing all bkg
 ````
