@@ -126,4 +126,7 @@ combine -M AsymptoticLimits workspace.root -m 125 --run expected --expectSignal 
 
 python model_rendering.py -y 2018 -c sig # for rendering all sig 
 python model_rendering.py -y 2018 -c bkg # for redeing all bkg
+
+
+python merge_sig_models.py -y 2018 # for signal only
 ````
