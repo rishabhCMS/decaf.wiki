@@ -129,4 +129,6 @@ python model_rendering.py -y 2018 -c bkg # for redeing all bkg
 
 
 python merge_sig_models.py -y 2018 # for signal only
+
+ python combine_commands.py -y 2018. # for running combine asymptotic limits for all signal samples 
 ````
