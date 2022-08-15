@@ -132,4 +132,6 @@ python merge_sig_models.py -y 2018 # for signal only
 python combine_commands.py -y 2018 # for running combine asymptotic limits for all signal samples 
 
 python combine_total.py for all combined
+
+python limit.py --era all_years --extrapolate True  #plot limits
 ````
