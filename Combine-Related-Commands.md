@@ -138,5 +138,7 @@ python limit.py --era all_years --extrapolate True  #plot limits
 #prefits and postfits
 ````console
 python script_prefit_postfit.py -f 2018
-````
+python script_prefit_postfit.py -f 2017
+python script_prefit_postfit.py -f 2016preVFP
+python script_prefit_postfit.py -f 2016postVFP
 ````
