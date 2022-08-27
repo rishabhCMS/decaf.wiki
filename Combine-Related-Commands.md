@@ -134,4 +134,9 @@ python combine_commands.py -y 2018 # for running combine asymptotic limits for a
 python combine_total.py for all combined
 
 python limit.py --era all_years --extrapolate True  #plot limits
+
+#prefits and postfits
+````console
+python script_prefit_postfit.py -f 2018
+````
 ````
