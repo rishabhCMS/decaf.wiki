@@ -252,8 +252,9 @@ Now there are two methods
 
 Detailed explanation of this effect: Master thesis of Markéta JANSOVÁ: https://cds.cern.ch/record/2647308/files/CERN-THESIS-2018-242.pdf 
 https://github.com/cms-sw/cmssw/blob/master/SimGeneral/MixingModule/python/SiStripSimParameters_cfi.py#L130
-
-git clone --recursive ssh://[git@gitlab.cern.ch:7999/tdr/notes/AN-20-061.git](https://mmm.cern.ch/owa/redir.aspx?C=1dJo8UxLSTxDzDiJ_dUmHIz3KvK0814I_SiDuuCmrcEryuDO95TaCA..&URL=http%3a%2f%2fgit%40gitlab.cern.ch%3a7999%2ftdr%2fnotes%2fAN-20-061.git)
-cd AN-20-061
+````console
+git clone --recursive ssh://[git@gitlab.cern.ch:7999/tdr/notes/AN-22-116 .git]
+cd AN-22-116
 eval `utils/tdr runtime -sh`
 tdr --style=an --temp_dir=pdf_is_here b
+````
