@@ -142,3 +142,10 @@ python script_prefit_postfit.py -f 2017
 python script_prefit_postfit.py -f 2016preVFP
 python script_prefit_postfit.py -f 2016postVFP
 ````
+#impacts and pull pdf
+````console
+combineTool.py -M Impacts -d workspace.root -m 200 --rMin -1 --rMax 2 --robustFit 1 --doInitialFit -t -1 --expectSignal 0
+combineTool.py -M Impacts -d workspace.root -m 200 --rMin -1 --rMax 2 --robustFit 1 --doFits -t -1 --expectSignal 0
+combineTool.py -M Impacts -d workspace.root -m 200 --rMin -1 --rMax 2 --robustFit 1 --output impacts.json -t -1 --expectSignal 0
+plotImpacts.py -i impacts.json -o impacts_asimov
+````
