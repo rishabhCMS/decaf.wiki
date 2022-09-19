@@ -86,13 +86,13 @@ cmsenv
 cd decaf/analysis
 python render.py -m test_ttbare.2018
 cd datacards/test2018
-text2workspace.py ttbare.txt  -o workspace_ttbare.root
+text2workspace.py ttbare.txt  -o workspace.root
 ##s+b fit diagnostics
-combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 1 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
+combine -M FitDiagnostics workspace.root  -t -1 --expectSignal 1 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
 ## diffNuisances
 python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnostics.root --all
 ## b-only fit diagnostics
-combine -M FitDiagnostics workspace_ttbare.root  -t -1 --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
+combine -M FitDiagnostics workspace.root  -t -1 --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
 ## diffNuisances
 python ../../../../HiggsAnalysis/CombinedLimit/test/diffNuisances.py fitDiagnostics.root --all
 
@@ -112,7 +112,7 @@ root [4] h->SetTitle("2018 Pulls");
 root [5] nuisances->Print();
 
 ````console
-combine -M FitDiagnostics workspace_combined.root --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
+combine -M FitDiagnostics workspace.root --expectSignal 0 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
 python ../../macros/diffNuisances.py fitDiagnostics.root  -g Plot_asimov.root --all
 
 ````
