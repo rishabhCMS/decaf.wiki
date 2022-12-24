@@ -149,3 +149,16 @@ combineTool.py -M Impacts -d workspace.root -m 200 --rMin -1 --rMax 2 --robustFi
 combineTool.py -M Impacts -d workspace.root -m 200 --rMin -1 --rMax 2 --robustFit 1 --output impacts.json -t -1 --expectSignal 0
 plotImpacts.py -i impacts.json -o impacts_asimov
 ````
+
+# prefit postfit
+````console
+cd ../Mphi-2000_Mchi-500.2016preVFP
+combineCards.py sre2016preVFPMphi-2000-Mchi-500.txt srm2016preVFPMphi-2000-Mchi-500.txt > combined.txt
+
+text2workspace.py combined.txt -o workspace.root
+
+combine -M FitDiagnostics workspace.root --expectSignal 1 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
+
+PostFitShapesFromWorkspace -w workspace.root -d combined.txt -f fitDiagnostics.root:fit_s --postfit --sampling --samples 300 --skip-proc-errs -o outputfile.root
+
+````
