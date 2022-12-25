@@ -157,8 +157,12 @@ combineCards.py sre2016preVFPMphi-2000-Mchi-500.txt srm2016preVFPMphi-2000-Mchi-
 
 text2workspace.py combined.txt -o workspace.root
 
+
+combine -M FitDiagnostics workspace.root -m 200 --rMin -1 --rMax 2 --saveShapes --saveWithUncertainties --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
+
 #for S+B fit 
 combine -M FitDiagnostics workspace.root --expectSignal 1 --minos=all --cminDefaultMinimizerStrategy 0 --forceRecreateNLL
+
 
 PostFitShapesFromWorkspace -w workspace.root -d combined.txt -f fitDiagnostics.root:fit_s --postfit --sampling --samples 300 --skip-proc-errs -o outputfile.root
 
